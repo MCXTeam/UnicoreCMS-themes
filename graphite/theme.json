@@ -1,14 +1,16 @@
 {
   "id": "graphite",
-  "name": { "ru": "Графит", "en": "Graphite" },
-  "version": "1.0.0",
-  "unicoreApi": "^1.3.0",
+  "name": {
+    "ru": "Графит",
+    "en": "Graphite"
+  },
+  "version": "1.1.0",
+  "unicoreApi": "^1.17.0",
   "side": "admin",
   "componentPrefix": "Theme",
-  "primevue": "lara",
   "primevueTokens": {
-    "semantic": {
-      "primary": {
+    "primitive": {
+      "brand": {
         "50": "#f9fafb",
         "100": "#f3f4f6",
         "200": "#e5e7eb",
@@ -22,14 +24,17 @@
         "950": "#030712"
       },
       "borderRadius": {
-        "sm": "2px",
+        "xs": "2px",
+        "sm": "3px",
         "md": "4px",
-        "lg": "6px"
+        "lg": "6px",
+        "xl": "8px"
       }
     }
   },
-  "tokens": "./assets/tokens.scss",
   "pages": {
-    "replace": { "/": "./pages/index.vue" }
+    "replace": {
+      "/": "./pages/index.vue"
+    }
   }
 }
